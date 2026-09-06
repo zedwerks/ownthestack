@@ -230,10 +230,6 @@ gets by default.
   elsewhere in this project's earlier draft) but no French content exists
   yet and the locale-switching UI isn't wired up. Get the English argument
   right first.
-- **AI-generated imagery/narration**, the in-browser CMS editor, and the
-  style-guide/eval pipeline the Alberta original has — intentionally left
-  out for now. See the git history of the earlier SPA draft if any of these
-  turn out to be worth adding back deliberately.
 
 ## License
 
