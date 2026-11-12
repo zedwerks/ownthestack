@@ -63,11 +63,11 @@
   {
     "id": "governance",
     "order": 7,
-    "status": "planned",
-    "tags": ["consortium", "governance", "federal-provincial"],
+    "status": "draft",
+    "tags": ["governance", "funding", "open source", "AI", "federal-provincial-territorial"],
     "en": {
-      "title": "Who Holds the Pen",
-      "abstract": "A governance model for a federal-provincial-territorial consortium that can make binding technical decisions without recreating the health-transfer disputes of the last thirty years."
+      "title": "Who Holds the Pen: Fund the Teams That Deliver",
+      "abstract": "A federal mandate, committed provincial and territorial funding, and an open-source project built by accountable teams across Canada. A delivery model that learns from Infoway's experience, divides the work, and uses AI to accelerate engineering while keeping people responsible for the result."
     }
   },
   {
