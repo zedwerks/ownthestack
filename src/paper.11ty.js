@@ -1,4 +1,5 @@
 const { layout, renderBlocks, escapeHtml } = require("./_lib/render.js");
+const { socialPath } = require("./_lib/social.js");
 
 const publicationDateFormatter = new Intl.DateTimeFormat("en-CA", {
   year: "numeric",
@@ -91,6 +92,7 @@ class PaperPage {
     `;
 
     const canonical = `https://${site.domain}/paper/${paperMeta.id}/`;
+    const image = `https://${site.domain}${socialPath(paperMeta)}`;
 
     const jsonLd = {
       "@context": "https://schema.org",
@@ -98,7 +100,7 @@ class PaperPage {
       headline: paperMeta.en.title,
       description: paperMeta.en.abstract,
       url: canonical,
-      image: `https://${site.domain}/assets/og-image.png`,
+      image,
       inLanguage: "en-CA",
       keywords: paperMeta.tags?.join(", "),
       ...(datePublished ? { datePublished: datePublished.iso } : {}),
@@ -130,6 +132,8 @@ class PaperPage {
       description,
       activeNav: "papers",
       canonical,
+      image,
+      imageAlt: title,
       type: "article",
       datePublished: datePublished?.iso,
       dateModified: dateModified?.iso || datePublished?.iso,

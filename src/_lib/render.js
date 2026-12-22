@@ -1,3 +1,5 @@
+const { width, previewHeight, socialPath } = require("./social.js");
+
 function escapeHtml(str = "") {
   return String(str)
     .replace(/&/g, "&amp;")
@@ -85,7 +87,8 @@ function layout({
   bodyHtml,
   canonical,
   type = "website",
-  image = "/assets/og-image.png",
+  image = socialPath(),
+  imageAlt = `${site.title} — ${site.subtitle}`,
   datePublished,
   dateModified,
   jsonLd,
@@ -116,12 +119,17 @@ function layout({
   <meta property="og:description" content="${escapeHtml(description)}" />
   <meta property="og:type" content="${isArticle ? "article" : "website"}" />
   <meta property="og:url" content="${canonical || ""}" />
-  <meta property="og:image" content="${absoluteImage}" />
+  <meta property="og:image" content="${escapeHtml(absoluteImage)}" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="${width}" />
+  <meta property="og:image:height" content="${previewHeight}" />
+  <meta property="og:image:alt" content="${escapeHtml(imageAlt)}" />
   <meta property="og:locale" content="en_CA" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escapeHtml(title)}" />
   <meta name="twitter:description" content="${escapeHtml(description)}" />
-  <meta name="twitter:image" content="${absoluteImage}" />
+  <meta name="twitter:image" content="${escapeHtml(absoluteImage)}" />
+  <meta name="twitter:image:alt" content="${escapeHtml(imageAlt)}" />
   ${
     isArticle
       ? `${datePublished ? `<meta property="article:published_time" content="${escapeHtml(datePublished)}" />` : ""}

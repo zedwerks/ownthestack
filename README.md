@@ -76,6 +76,24 @@ src/
                                   or supporting claim
 ```
 
+## Sharing on LinkedIn
+
+`npm run build` creates two PNGs for the site and each paper with a body.
+Use the paper ID from its URL as the filename, or `own-the-stack` for the site.
+
+- **Link preview** (1200 × 675). Sharing the URL automatically uses the image
+  in `_site/assets/social/`. LinkedIn controls the thumbnail size.
+- **Photo post** (1200 × 1500). For a larger graphic, start a new post, attach
+  the PNG from `_site/assets/linkedin/` as a photo, and paste the article URL
+  into the post text. Use the paper title as alt text.
+
+For example, the BC paper's upload is
+`_site/assets/linkedin/bc-one-clinical-record.png`. After deployment it's
+also available at `https://ownthestack.ca/assets/linkedin/bc-one-clinical-record.png`.
+If a link preview is stale after deployment, inspect the article URL in
+[LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) before
+creating a new post. Existing posts keep their original previews.
+
 ## Writing a paper
 
 Papers are authored as plain Markdown — the goal is that anyone can open a
