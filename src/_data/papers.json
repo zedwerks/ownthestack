@@ -21,8 +21,18 @@
     }
   },
   {
-    "id": "open-source-foundations",
+    "id": "bc-one-clinical-record",
     "order": 3,
+    "status": "published",
+    "tags": ["British Columbia", "clinical record", "CIS", "interoperability", "procurement"],
+    "en": {
+      "title": "British Columbia Needs One Clinical Record, Not One Vendor",
+      "abstract": "Why consolidating British Columbia's existing CIS platforms, mandating genuine interoperability, and preserving a competitive market is a better starting point than replacing the province's clinical infrastructure."
+    }
+  },
+  {
+    "id": "open-source-foundations",
+    "order": 4,
     "status": "published",
     "tags": ["OpenMRS", "Bahmni", "openEHR", "architecture"],
     "en": {
@@ -32,7 +42,7 @@
   },
   {
     "id": "architecture",
-    "order": 4,
+    "order": 5,
     "status": "planned",
     "tags": ["modularity", "FHIR", "CA Core+", "provinces"],
     "en": {
@@ -42,7 +52,7 @@
   },
     {
     "id": "health-identity",
-    "order": 5,
+      "order": 6,
     "status": "published",
     "tags": ["health-identity", "overview", "context", "iso"],
     "en": {
@@ -52,7 +62,7 @@
   },
   {
     "id": "landscape-analysis",
-    "order": 6,
+    "order": 7,
     "status": "planned",
     "tags": ["landscape", "analysis", "overview", "context"],
     "en": {
@@ -62,7 +72,7 @@
   },  
   {
     "id": "governance",
-    "order": 7,
+    "order": 8,
     "status": "draft",
     "tags": ["governance", "funding", "open source", "AI", "federal-provincial-territorial"],
     "en": {
@@ -72,7 +82,7 @@
   },
   {
     "id": "funding",
-    "order": 8,
+    "order": 9,
     "status": "planned",
     "tags": ["funding", "mandated contribution", "procurement policy"],
     "en": {
@@ -82,7 +92,7 @@
   },
   {
     "id": "roadmap",
-    "order": 9,
+    "order": 10,
     "status": "planned",
     "tags": ["timeline", "delivery", "pilots"],
     "en": {
